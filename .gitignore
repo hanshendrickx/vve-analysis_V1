@@ -1,0 +1,7 @@
+.venv/ 
+__pycache__/ 
+*.pyc 
+.marimo.toml 
+uv.lock 
+.python-version 
+__marimo__/ 
